@@ -399,3 +399,7 @@ mark.do{background:var(--do-tint);color:inherit;font-weight:700;border-radius:4p
 .scenes button.next .nx{font-weight:900;margin-left:2px}
 @keyframes nextCall{50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--accent) 35%,transparent)}}
 @media (prefers-reduced-motion:reduce){.scenes button.next{animation:none}}
+
+/* ✓ right, ✗ wrong beside every colour that marks an answer (10 Dec 2026, colour-blind pupils; labs-shared/marks/marks.js,
+   copied in as js/marks.js). This page's wrong is amber, so its cross is amber too (marks.js reads --mk-no). */
+:root{--mk-no:var(--amber)}

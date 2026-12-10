@@ -113,7 +113,7 @@
       ans.put(id, { v: vals, tries, ok: all ? 1 : 0, marked: 1 });
       if (all) { lock(false); return; }
       ui.status('Try ' + (tries + 1));
-      ui.say(say, ok.some(Boolean) ? 'Not right yet: change the ones in amber. Spelling counts.' : 'Not right yet. Spelling counts: check the word bank.', 'no');
+      ui.say(say, ok.some(Boolean) ? 'Not right yet: change the ones marked wrong. Spelling counts.' : 'Not right yet. Spelling counts: check the word bank.', 'no');
       showBtn();
     }
   }
